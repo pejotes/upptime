@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.02%",
     "uptimeYear": "99.78%",
-    "time": 3574,
-    "timeDay": 3009,
-    "timeWeek": 3230,
-    "timeMonth": 3120,
-    "timeYear": 3483,
+    "time": 3573,
+    "timeDay": 3833,
+    "timeWeek": 3356,
+    "timeMonth": 3091,
+    "timeYear": 3484,
     "dailyMinutesDown": {
       "2026-02-05": 25,
       "2026-04-14": 104,
@@ -40,10 +40,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "96.03%",
     "time": 1778,
-    "timeDay": 2310,
-    "timeWeek": 2475,
-    "timeMonth": 2109,
-    "timeYear": 1768,
+    "timeDay": 2105,
+    "timeWeek": 2461,
+    "timeMonth": 2097,
+    "timeYear": 1767,
     "dailyMinutesDown": {
       "2026-05-26": 159,
       "2026-05-27": 207,
@@ -114,11 +114,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 829,
-    "timeDay": 797,
-    "timeWeek": 860,
-    "timeMonth": 839,
-    "timeYear": 817,
+    "time": 830,
+    "timeDay": 844,
+    "timeWeek": 868,
+    "timeMonth": 824,
+    "timeYear": 818,
     "dailyMinutesDown": {}
   },
   {
@@ -127,7 +127,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/swift-buf1.citycloud.com.ico",
     "slug": "obj-buf-1",
     "status": "down",
-    "uptime": "52.67%",
+    "uptime": "52.64%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
@@ -138,7 +138,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2027-01-01": 289,
+      "2027-01-02": 258,
+      "2027-01-01": 1440,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
@@ -501,8 +502,7 @@
       "2026-01-06": 1440,
       "2026-01-05": 1440,
       "2026-01-04": 1440,
-      "2026-01-03": 1440,
-      "2026-01-02": 1440
+      "2026-01-03": 1440
     }
   },
   {
@@ -516,11 +516,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 846,
-    "timeDay": 808,
-    "timeWeek": 893,
-    "timeMonth": 838,
-    "timeYear": 832,
+    "time": 847,
+    "timeDay": 869,
+    "timeWeek": 854,
+    "timeMonth": 835,
+    "timeYear": 833,
     "dailyMinutesDown": {}
   },
   {
@@ -534,11 +534,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 879,
-    "timeDay": 921,
-    "timeWeek": 993,
-    "timeMonth": 917,
-    "timeYear": 854,
+    "time": 880,
+    "timeDay": 1204,
+    "timeWeek": 1026,
+    "timeMonth": 921,
+    "timeYear": 855,
     "dailyMinutesDown": {}
   }
 ]
